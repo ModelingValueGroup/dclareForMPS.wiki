@@ -1,4 +1,8 @@
 ### aapje
 [myself](qq.md)
 
-![ex.jpeg](aaa%2Fex.jpeg)
+![ex.jpeg](ex.jpeg)
+[[ex.jpeg]]
+[[aaa/ex.jpeg]]
+[[./ex.jpeg]]
+[[./aaa/ex.jpeg]]
