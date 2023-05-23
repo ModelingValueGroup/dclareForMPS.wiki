@@ -33,6 +33,10 @@ For more information about each version, click on the respective links. [[Link T
 - [https://github.com/ModelingValueGroup/dclareForMPS/wiki/aaa/qq](https://github.com/ModelingValueGroup/dclareForMPS/wiki/aaa/qq)
 
 
+- [https://github.com/ModelingValueGroup/dclareForMPS/wiki/master/aaa/qq.md](https://github.com/ModelingValueGroup/dclareForMPS/wiki/master/aaa/qq.md)
+- [https://github.com/ModelingValueGroup/dclareForMPS/wiki/master/aaa/qq](https://github.com/ModelingValueGroup/dclareForMPS/wiki/master/aaa/qq)
+
+
 - [aaa#qq.md](aaa#qq.md)
 - [aaa#q](aaa#qq)
 
