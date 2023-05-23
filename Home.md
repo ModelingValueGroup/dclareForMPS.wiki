@@ -13,18 +13,6 @@ from which they were built:
 
 For more information about each version, click on the respective links. [[Link Text|3.0.1/main.md]]
 
-- [qq.md](qq.md)
-- [qq](qq)
 
-
-- [aaa$qq.md](aaa$qq.md)
-- [aaa$q](aaa$qq)
-
-
-- [aaa - qq.md](aaa%20-%20qq.md)
-- [aaa - q](aaa%20-%20qq)
-
-
-- [aaa – qq.md](aaa%20–%20qq.md)
-- [aaa – q](aaa%20–%20qq)
+- [aaa/q](aaa%20–%20qq)
 
