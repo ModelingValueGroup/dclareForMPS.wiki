@@ -1,4 +1,4 @@
 ### aapje
 [myself](qq.md)
 
-![ex.jpeg](ex.jpeg)
+![ex.jpeg](asdasd/ex.jpeg)
