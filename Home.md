@@ -14,12 +14,28 @@ For more information about each version, click on the respective links. [[Link T
 
 - [qq.md](qq.md)
 - [qq](qq)
+
+
+- [https://github.com/ModelingValueGroup/dclareForMPS/wiki/qq.md](https://github.com/ModelingValueGroup/dclareForMPS/wiki/qq.md)
+- [https://github.com/ModelingValueGroup/dclareForMPS/wiki/qq](https://github.com/ModelingValueGroup/dclareForMPS/wiki/qq)
+
+
 - [aaa%2Fqq.md](aaa%2Fqq.md)
 - [aaa%2Fqq](aaa%2Fqq)
+
+
 - [aaa/qq.md](aaa/qq.md)
 - [aaa/qq](aaa/qq)
+
+
+- [https://github.com/ModelingValueGroup/dclareForMPS/wiki/aaa/qq.md](https://github.com/ModelingValueGroup/dclareForMPS/wiki/aaa/qq.md)
+- [https://github.com/ModelingValueGroup/dclareForMPS/wiki/aaa/qq](https://github.com/ModelingValueGroup/dclareForMPS/wiki/aaa/qq)
+
+
 - [aaa#qq.md](aaa#qq.md)
 - [aaa#q](aaa#qq)
+
+
 - [aaa$qq.md](aaa$qq.md)
 - [aaa$q](aaa$qq)
 
