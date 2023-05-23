@@ -1,4 +1,4 @@
 ### aapje
 
-- [qq.md](qq.md)
+- [qq](qq)
 - ![ex.jpeg](ex.jpeg)
