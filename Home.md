@@ -10,4 +10,4 @@ from which they were built:
 | [3.0.1](3.0.1/main) | 23-05-2023 | [develop](https://github.com/ModelingValueGroup/dclareForMPS/tree/develop) | [dd89a93](https://github.com/ModelingValueGroup/dclareForMPS/tree/dd89a93dedf92b0267a0e9ae292c8fb181579ca8) |
 | [3.0.1](3.0.1/main.md) | 23-05-2023 | [develop](https://github.com/ModelingValueGroup/dclareForMPS/tree/develop) | [6ddf458](https://github.com/ModelingValueGroup/dclareForMPS/tree/6ddf458e5cbb836c7a4473ec87ed6c0478cd46c4) |
 
-For more information about each version, click on the respective links. [[Link Text|Home]]
+For more information about each version, click on the respective links. [[Link Text|3.0.1/main.md]]
