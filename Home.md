@@ -14,6 +14,5 @@ from which they were built:
 For more information about each version, click on the respective links. [[Link Text|3.0.1/main.md]]
 
 
-- [qq](aaa%E2%80%93qq)
 - [ww](aaa–qq)
 - ![ex.jpeg](aaa$ex.jpeg)
