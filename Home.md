@@ -13,7 +13,3 @@ from which they were built:
 | [3.0.1](3.0.1%2Fmain.md) | 23-05-2023 | [develop](https://github.com/ModelingValueGroup/dclareForMPS/tree/develop) | [6ddf458](https://github.com/ModelingValueGroup/dclareForMPS/tree/6ddf458e5cbb836c7a4473ec87ed6c0478cd46c4) |
 
 For more information about each version, click on the respective links. [[Link Text|3.0.1/main.md]]
-
-
-- [ww](aaa–qq)
-- ![ex.jpeg](aaa$ex.jpeg)
