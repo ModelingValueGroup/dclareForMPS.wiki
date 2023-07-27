@@ -6,7 +6,7 @@ Below, you can find links to the documentation of the various versions of the pl
 
 |         version          |    date    |                                    branch                                    |                                                      repo link                                                      |
 |:------------------------:|:----------:|:----------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------:|
-| [3.0.2](3.0.2–DclareForMPS) | 20-07-2023 | [`develop`](https://github.com/ModelingValueGroup/dclareForMPS/tree/develop) | [`8221c38`](https://github.com/ModelingValueGroup/dclareForMPS/tree/8221c388e2ab5db79fdd706e975670a24719212d) |
+| [3.0.2](3.0.2–DclareForMPS) | 27-07-2023 | [`develop`](https://github.com/ModelingValueGroup/dclareForMPS/tree/develop) | [`fa8a850`](https://github.com/ModelingValueGroup/dclareForMPS/tree/fa8a85039b24e1555bfb52e3b4633180c196c278) |
 
 Please click the links above for the documentation of each version.
 This wiki is generated automatically from the respective branches in the source directory.
