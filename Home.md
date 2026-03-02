@@ -6,7 +6,7 @@ Below, you can find links to the documentation of the various versions of the pl
 
 |         version          |    date    |                                    branch                                    |                                                      repo link                                                      |
 |:------------------------:|:----------:|:----------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------:|
-| [5.1.0](5.1.0–DclareForMPS) | 02-03-2026 | [`develop`](https://github.com/ModelingValueGroup/dclareForMPS/tree/develop) | [`b75b85f`](https://github.com/ModelingValueGroup/dclareForMPS/tree/b75b85f4c6593becb0cfa5ac5aa883c1f026b09d) |
+| [5.1.0](5.1.0–DclareForMPS) | 02-03-2026 | [`develop`](https://github.com/ModelingValueGroup/dclareForMPS/tree/develop) | [`79e4274`](https://github.com/ModelingValueGroup/dclareForMPS/tree/79e4274714e0142bd7d3bd45389faa710ceb8418) |
 | [4.1.0](4.1.0–DclareForMPS) | 02-12-2025 | [`develop`](https://github.com/ModelingValueGroup/dclareForMPS/tree/develop) | [`90db33b`](https://github.com/ModelingValueGroup/dclareForMPS/tree/90db33b26f28b53711a021b34b1578d92032f98a) |
 | [4.0.0](4.0.0–DclareForMPS) | 27-06-2024 | [`refs/tags/v2022.3`](https://github.com/ModelingValueGroup/dclareForMPS/tree/refs/tags/v2022.3) | [`3fd9deb`](https://github.com/ModelingValueGroup/dclareForMPS/tree/3fd9debbc3ecf7e031c77b51a9a48227547ac7ef) |
 | [3.1.0](3.1.0–DclareForMPS) | 19-08-2023 | [`master`](https://github.com/ModelingValueGroup/dclareForMPS/tree/master) | [`26b7783`](https://github.com/ModelingValueGroup/dclareForMPS/tree/26b7783ad45a012f4984d5865fddfd3dd584b83e) |
